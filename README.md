@@ -1,5 +1,4 @@
 # Photo-to-PDF-Convert-Resize
-Privacy policy for photo to pdf
 Privacy Policy for Photo to PDF: Convert & Resize
 Effective Date: 3/12/2026
 Developer: 11 Apps
